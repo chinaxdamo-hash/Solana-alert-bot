@@ -1454,5 +1454,15 @@
     "net_pct": -101.20614525139665,
     "net_sol": -0.10120614525139665,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+    "symbol": "XRP1000",
+    "pair_address": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
+    "entry_price": 0.0001376,
+    "entry_time": 1795898807.297033,
+    "last_price": 0.0001376,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
