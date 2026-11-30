@@ -1486,5 +1486,25 @@
     "net_pct": -100.89622641509433,
     "net_sol": -0.10089622641509434,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+    "symbol": "geeg",
+    "pair_address": "AkoemBrSBXWPGMpPAaSBGuJQKxcuNhCcRGttmxpofykr",
+    "entry_price": 0.0001552,
+    "entry_time": 1796076310.8740447,
+    "last_price": 0.0001552,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
+    "symbol": "Echo",
+    "pair_address": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
+    "entry_price": 6.987e-05,
+    "entry_time": 1796076311.8574455,
+    "last_price": 6.987e-05,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
