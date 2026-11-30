@@ -1470,5 +1470,15 @@
     "net_pct": -40.5843023255814,
     "net_sol": -0.040584302325581405,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump",
+    "symbol": "MoonJak",
+    "pair_address": "6KTVw2wrWxHpm4DGiG29uzJSXfHVRSR4GTaitMNKX6zU",
+    "entry_price": 0.0002332,
+    "entry_time": 1795998406.3835611,
+    "last_price": 0.0002332,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
