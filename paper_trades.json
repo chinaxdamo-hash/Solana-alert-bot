@@ -1493,9 +1493,15 @@
     "pair_address": "AkoemBrSBXWPGMpPAaSBGuJQKxcuNhCcRGttmxpofykr",
     "entry_price": 0.0001552,
     "entry_time": 1796076310.8740447,
-    "last_price": 0.0001552,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.000112,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.000112,
+    "exit_time": 1796122132.5372977,
+    "gross_pct": -27.835051546391753,
+    "net_pct": -29.335051546391753,
+    "net_sol": -0.029335051546391756,
+    "exit_reason": "止损触发"
   },
   {
     "token": "HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump",
@@ -1503,8 +1509,14 @@
     "pair_address": "HMzme82pcfzWdRka5VYzVU8MJLP69PV289vhrKxYvQ5T",
     "entry_price": 6.987e-05,
     "entry_time": 1796076311.8574455,
-    "last_price": 6.987e-05,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 5.3e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 5.3e-06,
+    "exit_time": 1796122132.5372977,
+    "gross_pct": -92.4144840417919,
+    "net_pct": -93.9144840417919,
+    "net_sol": -0.0939144840417919,
+    "exit_reason": "止损触发"
   }
 ]
