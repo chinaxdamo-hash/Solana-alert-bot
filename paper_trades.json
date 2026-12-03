@@ -1518,5 +1518,15 @@
     "net_pct": -93.9144840417919,
     "net_sol": -0.0939144840417919,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
+    "symbol": "PqSC",
+    "pair_address": "E7P8F1NiD4zzwMDVaDx58QRWeSMsBWWmsHjxd6DERi8e",
+    "entry_price": 7.264e-05,
+    "entry_time": 1796293535.1628065,
+    "last_price": 7.264e-05,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
