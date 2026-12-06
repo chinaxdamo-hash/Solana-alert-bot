@@ -1557,8 +1557,14 @@
     "pair_address": "BAAD9rtq87UHxVn3QvxgpZV6vSkPMTgYD3FhVhqD9A58",
     "entry_price": 0.0003035,
     "entry_time": 1796524957.3781092,
-    "last_price": 0.0003035,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 1.291e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.291e-06,
+    "exit_time": 1796554618.8882055,
+    "gross_pct": -99.57462932454695,
+    "net_pct": -101.07462932454695,
+    "net_sol": -0.10107462932454694,
+    "exit_reason": "止损触发"
   }
 ]
