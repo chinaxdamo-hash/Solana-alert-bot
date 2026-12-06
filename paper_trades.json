@@ -1541,7 +1541,23 @@
     "pair_address": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
     "entry_price": 0.0004443,
     "entry_time": 1796506355.1499546,
-    "last_price": 0.0004443,
+    "last_price": 0.002916,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.002916,
+    "exit_time": 1796524956.07874,
+    "gross_pct": 556.3133018230925,
+    "net_pct": 554.8133018230925,
+    "net_sol": 0.5548133018230925,
+    "exit_reason": "止盈触发"
+  },
+  {
+    "token": "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump",
+    "symbol": "GBTC",
+    "pair_address": "BAAD9rtq87UHxVn3QvxgpZV6vSkPMTgYD3FhVhqD9A58",
+    "entry_price": 0.0003035,
+    "entry_time": 1796524957.3781092,
+    "last_price": 0.0003035,
     "status": "open",
     "stake_sol": 0.1
   }
