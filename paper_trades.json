@@ -1566,5 +1566,25 @@
     "net_pct": -101.07462932454695,
     "net_sol": -0.10107462932454694,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+    "symbol": "SCHROD",
+    "pair_address": "JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf",
+    "entry_price": 0.0001874,
+    "entry_time": 1796605974.4066293,
+    "last_price": 0.0001874,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+    "symbol": "BTC",
+    "pair_address": "rjpBUoJRnhghoFtDvHyMJV6nydNGBCqVfpSN7FubgzV",
+    "entry_price": 0.0003466,
+    "entry_time": 1796605975.2992172,
+    "last_price": 0.0003466,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
