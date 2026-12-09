@@ -1598,5 +1598,15 @@
     "net_pct": -101.14050778995961,
     "net_sol": -0.10114050778995962,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump",
+    "symbol": "Retail",
+    "pair_address": "B1ZSDPkDMF6pzKtaPXShqSEkrekBPcPXcSn565cXEMFe",
+    "entry_price": 0.000212,
+    "entry_time": 1796793479.7603853,
+    "last_price": 0.000212,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
