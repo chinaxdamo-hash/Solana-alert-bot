@@ -1630,5 +1630,25 @@
     "net_pct": -93.6752903907075,
     "net_sol": -0.09367529039070752,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump",
+    "symbol": "Up",
+    "pair_address": "861zfEzsYBfwsmuYXq6acTJjhqHo7gLM6ETMtvWgn1eK",
+    "entry_price": 9.929e-05,
+    "entry_time": 1797350356.4683592,
+    "last_price": 9.929e-05,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc",
+    "symbol": "PUMPC",
+    "pair_address": "G6atVUTVxXR4SHpumH9k798FdTVZyEpcxtoiiXJCSEse",
+    "entry_price": 0.0001681,
+    "entry_time": 1797350357.2233334,
+    "last_price": 0.0001681,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
