@@ -1662,5 +1662,15 @@
     "net_pct": -98.19660916121356,
     "net_sol": -0.09819660916121357,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+    "symbol": "ASSTRA",
+    "pair_address": "Fpxo3pJRVznZz5HLExX7Jg71fTDYv4zyqa8dYVk4Svwy",
+    "entry_price": 0.0001197,
+    "entry_time": 1797445508.5570638,
+    "last_price": 0.0001197,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
