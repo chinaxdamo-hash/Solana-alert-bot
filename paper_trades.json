@@ -1669,7 +1669,23 @@
     "pair_address": "Fpxo3pJRVznZz5HLExX7Jg71fTDYv4zyqa8dYVk4Svwy",
     "entry_price": 0.0001197,
     "entry_time": 1797445508.5570638,
-    "last_price": 0.0001197,
+    "last_price": 1.151e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.151e-06,
+    "exit_time": 1797467465.6738715,
+    "gross_pct": -99.03842940685045,
+    "net_pct": -100.53842940685045,
+    "net_sol": -0.10053842940685045,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+    "symbol": "AgenTWO",
+    "pair_address": "E817CxG3ATnpM9oXryuMqpGLi6CsJTpnwCL9vPVLBae6",
+    "entry_price": 0.0002959,
+    "entry_time": 1797467466.7543,
+    "last_price": 0.0002959,
     "status": "open",
     "stake_sol": 0.1
   }
