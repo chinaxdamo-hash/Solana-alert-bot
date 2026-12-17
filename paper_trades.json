@@ -1717,7 +1717,23 @@
     "pair_address": "9XFVAVZ5RiY6KyBq6XZL16ztki5SafH7JrSLYCiHm2LR",
     "entry_price": 9.161e-05,
     "entry_time": 1797532854.7981088,
-    "last_price": 9.161e-05,
+    "last_price": 1.333e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.333e-06,
+    "exit_time": 1797546704.4889095,
+    "gross_pct": -98.54491867700033,
+    "net_pct": -100.04491867700033,
+    "net_sol": -0.10004491867700033,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
+    "symbol": "MDX",
+    "pair_address": "FV9z74ptTUMLfLGKjsYTywkVBqjXDCfMSEeMDcHpiPYg",
+    "entry_price": 0.0002144,
+    "entry_time": 1797546705.9949434,
+    "last_price": 0.0002144,
     "status": "open",
     "stake_sol": 0.1
   }
