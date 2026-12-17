@@ -1710,5 +1710,15 @@
     "net_pct": 3.9970224461749817,
     "net_sol": 0.003997022446174982,
     "exit_reason": "持仓超时"
+  },
+  {
+    "token": "EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump",
+    "symbol": "PUMPERS",
+    "pair_address": "9XFVAVZ5RiY6KyBq6XZL16ztki5SafH7JrSLYCiHm2LR",
+    "entry_price": 9.161e-05,
+    "entry_time": 1797532854.7981088,
+    "last_price": 9.161e-05,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
