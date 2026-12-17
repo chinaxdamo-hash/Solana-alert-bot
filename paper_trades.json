@@ -1701,8 +1701,14 @@
     "pair_address": "GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt",
     "entry_price": 0.0002183,
     "entry_time": 1797489082.677866,
-    "last_price": 0.0002183,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0002303,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0002303,
+    "exit_time": 1797514978.5282052,
+    "gross_pct": 5.497022446174982,
+    "net_pct": 3.9970224461749817,
+    "net_sol": 0.003997022446174982,
+    "exit_reason": "持仓超时"
   }
 ]
