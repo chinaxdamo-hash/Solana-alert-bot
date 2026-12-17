@@ -1685,7 +1685,23 @@
     "pair_address": "E817CxG3ATnpM9oXryuMqpGLi6CsJTpnwCL9vPVLBae6",
     "entry_price": 0.0002959,
     "entry_time": 1797467466.7543,
-    "last_price": 0.0002959,
+    "last_price": 1.107e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.107e-06,
+    "exit_time": 1797489081.8546162,
+    "gross_pct": -99.6258871240284,
+    "net_pct": -101.1258871240284,
+    "net_sol": -0.1011258871240284,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+    "symbol": "TOYS",
+    "pair_address": "GXVxuppbLpxn9L1qAXr4QXoQPeCUmuLaAoCAkeD8n5mt",
+    "entry_price": 0.0002183,
+    "entry_time": 1797489082.677866,
+    "last_price": 0.0002183,
     "status": "open",
     "stake_sol": 0.1
   }
