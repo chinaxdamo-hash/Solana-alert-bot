@@ -1733,7 +1733,23 @@
     "pair_address": "FV9z74ptTUMLfLGKjsYTywkVBqjXDCfMSEeMDcHpiPYg",
     "entry_price": 0.0002144,
     "entry_time": 1797546705.9949434,
-    "last_price": 0.0002144,
+    "last_price": 0.0002408,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0002408,
+    "exit_time": 1797558219.1134343,
+    "gross_pct": 12.313432835820892,
+    "net_pct": 10.813432835820892,
+    "net_sol": 0.010813432835820893,
+    "exit_reason": "止盈触发"
+  },
+  {
+    "token": "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump",
+    "symbol": "CHADMAS",
+    "pair_address": "4MuMsXshDf9ZEqcQNDMfjPrhwHMLzWwvTSr7F9wkiNBU",
+    "entry_price": 0.0001122,
+    "entry_time": 1797558219.9623528,
+    "last_price": 0.0001122,
     "status": "open",
     "stake_sol": 0.1
   }
