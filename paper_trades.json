@@ -1758,5 +1758,15 @@
     "net_pct": -100.54010695187165,
     "net_sol": -0.10054010695187167,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+    "symbol": "ATTENTION",
+    "pair_address": "75X1CQaGSuL7kgHmhnQANCCbq7ip7bR7Acg34DJrpocA",
+    "entry_price": 0.000104,
+    "entry_time": 1797633348.772185,
+    "last_price": 0.000104,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
