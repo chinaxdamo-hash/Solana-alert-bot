@@ -1774,5 +1774,15 @@
     "net_pct": -37.01923076923077,
     "net_sol": -0.03701923076923077,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump",
+    "symbol": "SCLAUDE",
+    "pair_address": "EW1Q8HCf9eu9UwjZzvdjSz4QjtgbmA1e8qM9H1bMji3a",
+    "entry_price": 0.0001781,
+    "entry_time": 1797663608.904206,
+    "last_price": 0.0001781,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
