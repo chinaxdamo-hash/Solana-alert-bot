@@ -1790,5 +1790,25 @@
     "net_pct": -100.70830993823695,
     "net_sol": -0.10070830993823696,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
+    "symbol": "OSTR",
+    "pair_address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
+    "entry_price": 0.0001663,
+    "entry_time": 1797722889.3602006,
+    "last_price": 0.0001663,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
+    "symbol": "STONKMAS",
+    "pair_address": "51WW49W3baZhZhujTkBzyyEXG7HYpzSWfgT6FUkSw2yb",
+    "entry_price": 0.0001081,
+    "entry_time": 1797722890.2162733,
+    "last_price": 0.0001081,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
