@@ -1861,7 +1861,23 @@
     "pair_address": "4Gzc9iS3XyxkJN3mjXeMn3ifciNSAktN4R32Bbu9my92",
     "entry_price": 0.0001243,
     "entry_time": 1797755184.3768606,
-    "last_price": 0.0001243,
+    "last_price": 1.245e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.245e-06,
+    "exit_time": 1797777942.4146833,
+    "gross_pct": -98.99839098954143,
+    "net_pct": -100.49839098954143,
+    "net_sol": -0.10049839098954144,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+    "symbol": "KIN3TIQ",
+    "pair_address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
+    "entry_price": 9.506e-05,
+    "entry_time": 1797777943.633714,
+    "last_price": 9.506e-05,
     "status": "open",
     "stake_sol": 0.1
   }
