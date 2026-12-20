@@ -1797,9 +1797,15 @@
     "pair_address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
     "entry_price": 0.0001663,
     "entry_time": 1797722889.3602006,
-    "last_price": 0.0001663,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0001278,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0001278,
+    "exit_time": 1797732976.0353014,
+    "gross_pct": -23.15093205051113,
+    "net_pct": -24.65093205051113,
+    "net_sol": -0.024650932050511134,
+    "exit_reason": "止损触发"
   },
   {
     "token": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
@@ -1807,7 +1813,33 @@
     "pair_address": "51WW49W3baZhZhujTkBzyyEXG7HYpzSWfgT6FUkSw2yb",
     "entry_price": 0.0001081,
     "entry_time": 1797722890.2162733,
-    "last_price": 0.0001081,
+    "last_price": 1.133e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.133e-06,
+    "exit_time": 1797732976.0353014,
+    "gross_pct": -98.95189639222941,
+    "net_pct": -100.45189639222941,
+    "net_sol": -0.10045189639222941,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
+    "symbol": "LOLCOIN",
+    "pair_address": "BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
+    "entry_price": 0.0001104,
+    "entry_time": 1797732977.807022,
+    "last_price": 0.0001104,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
+    "symbol": "Claudn't",
+    "pair_address": "55F4usdxC8zzqiBhchUQHn1QParD6xToA6DaC8gjJ1z5",
+    "entry_price": 0.0002807,
+    "entry_time": 1797732978.639609,
+    "last_price": 0.0002807,
     "status": "open",
     "stake_sol": 0.1
   }
