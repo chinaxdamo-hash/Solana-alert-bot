@@ -1829,9 +1829,15 @@
     "pair_address": "BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
     "entry_price": 0.0001104,
     "entry_time": 1797732977.807022,
-    "last_price": 0.0001104,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 4.673e-05,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 4.673e-05,
+    "exit_time": 1797755182.207325,
+    "gross_pct": -57.67210144927536,
+    "net_pct": -59.17210144927536,
+    "net_sol": -0.059172101449275365,
+    "exit_reason": "止损触发"
   },
   {
     "token": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
@@ -1839,7 +1845,23 @@
     "pair_address": "55F4usdxC8zzqiBhchUQHn1QParD6xToA6DaC8gjJ1z5",
     "entry_price": 0.0002807,
     "entry_time": 1797732978.639609,
-    "last_price": 0.0002807,
+    "last_price": 1.217e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.217e-06,
+    "exit_time": 1797755182.207325,
+    "gross_pct": -99.5664410402565,
+    "net_pct": -101.0664410402565,
+    "net_sol": -0.10106644104025651,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump",
+    "symbol": "DECLAUDE",
+    "pair_address": "4Gzc9iS3XyxkJN3mjXeMn3ifciNSAktN4R32Bbu9my92",
+    "entry_price": 0.0001243,
+    "entry_time": 1797755184.3768606,
+    "last_price": 0.0001243,
     "status": "open",
     "stake_sol": 0.1
   }
