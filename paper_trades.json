@@ -1893,9 +1893,15 @@
     "pair_address": "BUTurPox9qzimhntXCDmhNRj3YsQHqsv8cwZDRyr2yAQ",
     "entry_price": 0.0001814,
     "entry_time": 1797872774.387224,
-    "last_price": 0.0001814,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0001676,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0001676,
+    "exit_time": 1797895986.7039664,
+    "gross_pct": -7.6074972436604105,
+    "net_pct": -9.107497243660411,
+    "net_sol": -0.009107497243660412,
+    "exit_reason": "持仓超时"
   },
   {
     "token": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
@@ -1903,7 +1909,33 @@
     "pair_address": "3994NnoCSdguyiRkpYZoSJ4FC8Y3npzkPBtBJzAQf1D9",
     "entry_price": 0.0001177,
     "entry_time": 1797872775.2922497,
-    "last_price": 0.0001177,
+    "last_price": 1.825e-05,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.825e-05,
+    "exit_time": 1797895986.7039664,
+    "gross_pct": -84.4944774851317,
+    "net_pct": -85.9944774851317,
+    "net_sol": -0.0859944774851317,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
+    "symbol": "CLANKER",
+    "pair_address": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8",
+    "entry_price": 0.000482,
+    "entry_time": 1797895988.211258,
+    "last_price": 0.000482,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun",
+    "symbol": "GLAB",
+    "pair_address": "C13h1JnVpwrr1UvrxCVMpdqBMLXhR9tpXGsJMqHem2vy",
+    "entry_price": 8.032e-05,
+    "entry_time": 1797895988.9740455,
+    "last_price": 8.032e-05,
     "status": "open",
     "stake_sol": 0.1
   }
