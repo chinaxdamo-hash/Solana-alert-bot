@@ -1886,5 +1886,25 @@
     "net_pct": 53.34956869345676,
     "net_sol": 0.053349568693456764,
     "exit_reason": "止盈触发"
+  },
+  {
+    "token": "8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc",
+    "symbol": "BUBU",
+    "pair_address": "BUTurPox9qzimhntXCDmhNRj3YsQHqsv8cwZDRyr2yAQ",
+    "entry_price": 0.0001814,
+    "entry_time": 1797872774.387224,
+    "last_price": 0.0001814,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump",
+    "symbol": "Bears",
+    "pair_address": "3994NnoCSdguyiRkpYZoSJ4FC8Y3npzkPBtBJzAQf1D9",
+    "entry_price": 0.0001177,
+    "entry_time": 1797872775.2922497,
+    "last_price": 0.0001177,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
