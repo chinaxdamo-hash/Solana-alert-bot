@@ -1925,9 +1925,15 @@
     "pair_address": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8",
     "entry_price": 0.000482,
     "entry_time": 1797895988.211258,
-    "last_price": 0.000482,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0006958,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0006958,
+    "exit_time": 1797912589.3628078,
+    "gross_pct": 44.356846473029044,
+    "net_pct": 42.856846473029044,
+    "net_sol": 0.042856846473029044,
+    "exit_reason": "止盈触发"
   },
   {
     "token": "ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun",
@@ -1935,7 +1941,23 @@
     "pair_address": "C13h1JnVpwrr1UvrxCVMpdqBMLXhR9tpXGsJMqHem2vy",
     "entry_price": 8.032e-05,
     "entry_time": 1797895988.9740455,
-    "last_price": 8.032e-05,
+    "last_price": 4.86e-05,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 4.86e-05,
+    "exit_time": 1797912589.3628078,
+    "gross_pct": -39.492031872509955,
+    "net_pct": -40.992031872509955,
+    "net_sol": -0.04099203187250995,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+    "symbol": "SPILLY",
+    "pair_address": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
+    "entry_price": 0.0003597,
+    "entry_time": 1797912591.305373,
+    "last_price": 0.0003597,
     "status": "open",
     "stake_sol": 0.1
   }
