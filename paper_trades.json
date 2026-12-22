@@ -1973,7 +1973,33 @@
     "pair_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
     "entry_price": 0.0001679,
     "entry_time": 1797963484.6818836,
-    "last_price": 0.0001679,
+    "last_price": 7.043e-05,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 7.043e-05,
+    "exit_time": 1797981684.8639846,
+    "gross_pct": -58.05241215008934,
+    "net_pct": -59.55241215008934,
+    "net_sol": -0.05955241215008934,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+    "symbol": "FRAUDE",
+    "pair_address": "GjrjfYsPFC6SXUT9aivNKHwZza5JuDysPyM4NsKLW1sQ",
+    "entry_price": 0.0002527,
+    "entry_time": 1797981685.7551324,
+    "last_price": 0.0002527,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump",
+    "symbol": "QPM",
+    "pair_address": "5tYXZdn6fApvj5ARwLKsFR9BC7S8n2bQumPTy9UBUyXG",
+    "entry_price": 0.0001295,
+    "entry_time": 1797981686.8951197,
+    "last_price": 0.0001295,
     "status": "open",
     "stake_sol": 0.1
   }
