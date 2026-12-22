@@ -1966,5 +1966,15 @@
     "net_pct": 342.2030859049208,
     "net_sol": 0.3422030859049208,
     "exit_reason": "止盈触发"
+  },
+  {
+    "token": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+    "symbol": "Qavvi",
+    "pair_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+    "entry_price": 0.0001679,
+    "entry_time": 1797963484.6818836,
+    "last_price": 0.0001679,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
