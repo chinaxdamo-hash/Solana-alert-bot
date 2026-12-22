@@ -1957,8 +1957,14 @@
     "pair_address": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
     "entry_price": 0.0003597,
     "entry_time": 1797912591.305373,
-    "last_price": 0.0003597,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.001596,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.001596,
+    "exit_time": 1797939551.2401779,
+    "gross_pct": 343.7030859049208,
+    "net_pct": 342.2030859049208,
+    "net_sol": 0.3422030859049208,
+    "exit_reason": "止盈触发"
   }
 ]
