@@ -2014,5 +2014,15 @@
     "net_pct": -100.61428571428571,
     "net_sol": -0.10061428571428571,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
+    "symbol": "humanso",
+    "pair_address": "BLHra5grKJeAGBH1tJQqpqGST8DtUyuVfhRKsKjaoMVh",
+    "entry_price": 0.0001486,
+    "entry_time": 1798047519.1922753,
+    "last_price": 0.0001486,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
