@@ -2053,7 +2053,23 @@
     "pair_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
     "entry_price": 0.0001674,
     "entry_time": 1798104593.7430928,
-    "last_price": 0.0001674,
+    "last_price": 0.0001735,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0001735,
+    "exit_time": 1798130953.0286503,
+    "gross_pct": 3.6439665471923455,
+    "net_pct": 2.1439665471923455,
+    "net_sol": 0.0021439665471923454,
+    "exit_reason": "持仓超时"
+  },
+  {
+    "token": "4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump",
+    "symbol": "XMASMOON",
+    "pair_address": "DPVFuzDxenSCaWxUA31BhNUtT1x6k8uXPCsAw3X4XnjG",
+    "entry_price": 0.0001006,
+    "entry_time": 1798130954.4570527,
+    "last_price": 0.0001006,
     "status": "open",
     "stake_sol": 0.1
   }
