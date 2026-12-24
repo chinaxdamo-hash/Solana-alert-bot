@@ -2069,7 +2069,23 @@
     "pair_address": "DPVFuzDxenSCaWxUA31BhNUtT1x6k8uXPCsAw3X4XnjG",
     "entry_price": 0.0001006,
     "entry_time": 1798130954.4570527,
-    "last_price": 0.0001006,
+    "last_price": 1.187e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.187e-06,
+    "exit_time": 1798148520.4369173,
+    "gross_pct": -98.82007952286283,
+    "net_pct": -100.32007952286283,
+    "net_sol": -0.10032007952286284,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
+    "symbol": "ONLYPUMP",
+    "pair_address": "6MNejxJ5n99QDmBtnx9YSCqJEgAHwH2LX7vgktYpKmEq",
+    "entry_price": 0.0003933,
+    "entry_time": 1798148521.8501031,
+    "last_price": 0.0003933,
     "status": "open",
     "stake_sol": 0.1
   }
