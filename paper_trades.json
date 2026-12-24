@@ -2030,5 +2030,15 @@
     "net_pct": -76.70188425302827,
     "net_sol": -0.07670188425302828,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump",
+    "symbol": "ZOLC",
+    "pair_address": "6PUBZ5truZ77fEBcxcfmsP4tdtGSwGsSmfsptfkovZAP",
+    "entry_price": 0.0003844,
+    "entry_time": 1798080259.7074718,
+    "last_price": 0.0003844,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
