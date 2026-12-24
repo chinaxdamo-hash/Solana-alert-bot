@@ -2037,7 +2037,23 @@
     "pair_address": "6PUBZ5truZ77fEBcxcfmsP4tdtGSwGsSmfsptfkovZAP",
     "entry_price": 0.0003844,
     "entry_time": 1798080259.7074718,
-    "last_price": 0.0003844,
+    "last_price": 1.164e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.164e-06,
+    "exit_time": 1798104592.9512882,
+    "gross_pct": -99.69719042663891,
+    "net_pct": -101.19719042663891,
+    "net_sol": -0.10119719042663892,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+    "symbol": "ZECT",
+    "pair_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+    "entry_price": 0.0001674,
+    "entry_time": 1798104593.7430928,
+    "last_price": 0.0001674,
     "status": "open",
     "stake_sol": 0.1
   }
