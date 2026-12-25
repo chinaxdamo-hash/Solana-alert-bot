@@ -2165,7 +2165,33 @@
     "pair_address": "HvHokr3LZFs9gbTS4rKVPDCJK7RwLheMBs68iuFdZP1z",
     "entry_price": 7.121e-05,
     "entry_time": 1798214403.4472628,
-    "last_price": 7.121e-05,
+    "last_price": 7.842e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 7.842e-06,
+    "exit_time": 1798233441.580189,
+    "gross_pct": -88.98750175537144,
+    "net_pct": -90.48750175537144,
+    "net_sol": -0.09048750175537144,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump",
+    "symbol": "SKYNETCAT",
+    "pair_address": "CcEqmTgazeH6WNF5jPRveXNCgHSCoNuwoHpKkw8Sd7oS",
+    "entry_price": 0.0001833,
+    "entry_time": 1798233450.9802687,
+    "last_price": 0.0001833,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
+    "symbol": "DOGEHELP",
+    "pair_address": "5mJramtitHE1mRUVmUhXsdqAuvMQ6JWfNsPq4nw8Npya",
+    "entry_price": 0.0001793,
+    "entry_time": 1798233451.9780126,
+    "last_price": 0.0001793,
     "status": "open",
     "stake_sol": 0.1
   }
