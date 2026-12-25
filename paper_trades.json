@@ -2133,9 +2133,15 @@
     "pair_address": "C5pFC5yGKK33HoRymRbCXH7gcKpSV8a9oBbBJSU2KyLF",
     "entry_price": 0.0002383,
     "entry_time": 1798188032.3092356,
-    "last_price": 0.0002383,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0001454,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0001454,
+    "exit_time": 1798214401.6766334,
+    "gross_pct": -38.98447335291648,
+    "net_pct": -40.48447335291648,
+    "net_sol": -0.04048447335291648,
+    "exit_reason": "止损触发"
   },
   {
     "token": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
@@ -2143,7 +2149,23 @@
     "pair_address": "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR",
     "entry_price": 0.0001964,
     "entry_time": 1798188032.9609523,
-    "last_price": 0.0001964,
+    "last_price": 0.000264,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.000264,
+    "exit_time": 1798214401.6766334,
+    "gross_pct": 34.419551934826885,
+    "net_pct": 32.919551934826885,
+    "net_sol": 0.03291955193482689,
+    "exit_reason": "止盈触发"
+  },
+  {
+    "token": "9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump",
+    "symbol": "KEKIUS",
+    "pair_address": "HvHokr3LZFs9gbTS4rKVPDCJK7RwLheMBs68iuFdZP1z",
+    "entry_price": 7.121e-05,
+    "entry_time": 1798214403.4472628,
+    "last_price": 7.121e-05,
     "status": "open",
     "stake_sol": 0.1
   }
