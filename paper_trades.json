@@ -2085,7 +2085,33 @@
     "pair_address": "6MNejxJ5n99QDmBtnx9YSCqJEgAHwH2LX7vgktYpKmEq",
     "entry_price": 0.0003933,
     "entry_time": 1798148521.8501031,
-    "last_price": 0.0003933,
+    "last_price": 1.254e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.254e-06,
+    "exit_time": 1798163683.4376814,
+    "gross_pct": -99.68115942028986,
+    "net_pct": -101.18115942028986,
+    "net_sol": -0.10118115942028987,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
+    "symbol": "COOLMOON",
+    "pair_address": "GZKmBBdSR6KW4orCRHXkDsHWVtVKwfno9EtcwwJ53Bns",
+    "entry_price": 0.0001962,
+    "entry_time": 1798163684.5073938,
+    "last_price": 0.0001962,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+    "symbol": "COINCHAIN",
+    "pair_address": "F3Z1Bp2UcDCMzNSGyHX9wJigGDeontHskJHvohVp4kc9",
+    "entry_price": 9.755e-05,
+    "entry_time": 1798163685.450625,
+    "last_price": 9.755e-05,
     "status": "open",
     "stake_sol": 0.1
   }
