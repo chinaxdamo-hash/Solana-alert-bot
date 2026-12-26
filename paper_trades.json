@@ -2222,5 +2222,15 @@
     "net_pct": -100.5071599045346,
     "net_sol": -0.10050715990453461,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+    "symbol": "ZANT",
+    "pair_address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
+    "entry_price": 0.0002197,
+    "entry_time": 1798311809.9479873,
+    "last_price": 0.0002197,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
