@@ -2181,9 +2181,15 @@
     "pair_address": "CcEqmTgazeH6WNF5jPRveXNCgHSCoNuwoHpKkw8Sd7oS",
     "entry_price": 0.0001833,
     "entry_time": 1798233450.9802687,
-    "last_price": 0.0001833,
-    "status": "open",
-    "stake_sol": 0.1
+    "last_price": 0.0001852,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0001852,
+    "exit_time": 1798248226.8631363,
+    "gross_pct": 1.0365521003818934,
+    "net_pct": -0.4634478996181066,
+    "net_sol": -0.00046344789961810665,
+    "exit_reason": "持仓超时"
   },
   {
     "token": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
@@ -2191,7 +2197,23 @@
     "pair_address": "5mJramtitHE1mRUVmUhXsdqAuvMQ6JWfNsPq4nw8Npya",
     "entry_price": 0.0001793,
     "entry_time": 1798233451.9780126,
-    "last_price": 0.0001793,
+    "last_price": 1.263e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.263e-06,
+    "exit_time": 1798248226.8631363,
+    "gross_pct": -99.29559397657557,
+    "net_pct": -100.79559397657557,
+    "net_sol": -0.10079559397657559,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump",
+    "symbol": "Pepe++",
+    "pair_address": "2zQGjWS1cDwoexX8GHLYVN3GAC83jJAu8R8VUFne6AGX",
+    "entry_price": 0.0001257,
+    "entry_time": 1798248228.7434309,
+    "last_price": 0.0001257,
     "status": "open",
     "stake_sol": 0.1
   }
