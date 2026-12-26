@@ -2229,7 +2229,23 @@
     "pair_address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
     "entry_price": 0.0002197,
     "entry_time": 1798311809.9479873,
-    "last_price": 0.0002197,
+    "last_price": 0.0008121,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 0.0008121,
+    "exit_time": 1798325097.205257,
+    "gross_pct": 269.64041875284477,
+    "net_pct": 268.14041875284477,
+    "net_sol": 0.2681404187528448,
+    "exit_reason": "止盈触发"
+  },
+  {
+    "token": "HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump",
+    "symbol": "BELIEVE",
+    "pair_address": "7yH55VqpuYdHhfzvkwTGDyw1Y1JSdJkaQLVeagoMRGtZ",
+    "entry_price": 0.0002931,
+    "entry_time": 1798325098.421972,
+    "last_price": 0.0002931,
     "status": "open",
     "stake_sol": 0.1
   }
