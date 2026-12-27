@@ -2245,7 +2245,33 @@
     "pair_address": "7yH55VqpuYdHhfzvkwTGDyw1Y1JSdJkaQLVeagoMRGtZ",
     "entry_price": 0.0002931,
     "entry_time": 1798325098.421972,
-    "last_price": 0.0002931,
+    "last_price": 1.233e-06,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 1.233e-06,
+    "exit_time": 1798336791.1641135,
+    "gross_pct": -99.57932446264074,
+    "net_pct": -101.07932446264074,
+    "net_sol": -0.10107932446264074,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump",
+    "symbol": "CatCursor",
+    "pair_address": "9ikkKzGwRCScMkgVVJhNa2t9SLGMA8ehmFxvUQmAA6rS",
+    "entry_price": 0.0001192,
+    "entry_time": 1798336792.228943,
+    "last_price": 0.0001192,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump",
+    "symbol": "$250",
+    "pair_address": "4itSTpxRmiJ9ByrRQxzCd69vphGHxQ8y3rneDJsNab5z",
+    "entry_price": 0.000123,
+    "entry_time": 1798336793.1634452,
+    "last_price": 0.000123,
     "status": "open",
     "stake_sol": 0.1
   }
