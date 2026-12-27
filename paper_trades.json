@@ -2286,5 +2286,25 @@
     "net_pct": -100.52357723577235,
     "net_sol": -0.10052357723577236,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "6e46uYp1HdCXnkRfxKXDzyQX4BWHYuvhrC5Ka4T3pump",
+    "symbol": "POTTER",
+    "pair_address": "EJ7RC7JiXNLZexLgRvFoUS4H7pE1duJRLcehS5oFAKq7",
+    "entry_price": 0.0002678,
+    "entry_time": 1798415655.5416057,
+    "last_price": 0.0002678,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "GRrPZojVKAgi9WPKdLNgfdj6PfAoKVCkRPyNF973pump",
+    "symbol": "CLARK",
+    "pair_address": "4hYsJ2SrTzMFuMqnJPEbDSmHVaDz7iFNH8DVbA7kRiCY",
+    "entry_price": 0.0001463,
+    "entry_time": 1798415656.3113616,
+    "last_price": 0.0001463,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
