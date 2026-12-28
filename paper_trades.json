@@ -2334,5 +2334,15 @@
     "net_pct": -101.10183150183151,
     "net_sol": -0.10110183150183152,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+    "symbol": "CI",
+    "pair_address": "AcxE6YsFQF6QGv8EVwwzcvvJm6KMwqXgzUPtT1JiHqGE",
+    "entry_price": 0.0001842,
+    "entry_time": 1798501617.987534,
+    "last_price": 0.0001842,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
