@@ -2350,5 +2350,25 @@
     "net_pct": -100.8414766558089,
     "net_sol": -0.10084147665580892,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
+    "symbol": "Wifyear",
+    "pair_address": "22FYW2RF9wJBzWmJr3XTXQVF1dEGfD5AUpWiUwXF7jRq",
+    "entry_price": 0.0001397,
+    "entry_time": 1798577791.4134777,
+    "last_price": 0.0001397,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+    "symbol": "MEME2027",
+    "pair_address": "3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH",
+    "entry_price": 0.0002226,
+    "entry_time": 1798577792.1057966,
+    "last_price": 0.0002226,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
