@@ -2405,7 +2405,33 @@
     "pair_address": "7vNVDbLWz5qcpChVhC3t9zxz9inWd9uo2qdMgRE5fLaF",
     "entry_price": 0.0001121,
     "entry_time": 1798648708.5758102,
-    "last_price": 0.0001121,
+    "last_price": 2.066e-05,
+    "status": "closed",
+    "stake_sol": 0.1,
+    "exit_price": 2.066e-05,
+    "exit_time": 1798669815.4134114,
+    "gross_pct": -81.5700267618198,
+    "net_pct": -83.0700267618198,
+    "net_sol": -0.0830700267618198,
+    "exit_reason": "止损触发"
+  },
+  {
+    "token": "9wmeF2dgsJWAUUGbpc66Z6JHmFyCArWanvCtfDYpump",
+    "symbol": "BMAX",
+    "pair_address": "QWC5CwGE3Tj7gGp8Lq5rPu2DBqrCDYULP6wJaKeLLSr",
+    "entry_price": 0.0001475,
+    "entry_time": 1798669816.1693842,
+    "last_price": 0.0001475,
+    "status": "open",
+    "stake_sol": 0.1
+  },
+  {
+    "token": "8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump",
+    "symbol": "Max",
+    "pair_address": "G9qDxZDGenZBYQq6FxbrUnd5NfxWAJCimCnA3deXHusV",
+    "entry_price": 0.0001885,
+    "entry_time": 1798669816.8817725,
+    "last_price": 0.0001885,
     "status": "open",
     "stake_sol": 0.1
   }
