@@ -2446,5 +2446,15 @@
     "net_pct": -100.77904509283819,
     "net_sol": -0.1007790450928382,
     "exit_reason": "止损触发"
+  },
+  {
+    "token": "6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump",
+    "symbol": "10M",
+    "pair_address": "7xRcASYUbaVkNWjvpuFW47Chx5V6oj2ZvngC7ULgFCfG",
+    "entry_price": 0.000103,
+    "entry_time": 1798713553.9614267,
+    "last_price": 0.000103,
+    "status": "open",
+    "stake_sol": 0.1
   }
 ]
